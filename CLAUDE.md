@@ -67,3 +67,5 @@ Animated videos with ElevenLabs sound.
   shots start on a spoken `cue` phrase in spec.json (2 pans per image). Paper Gold: `reels/paper-money` (95 s, ~3.5 min render).
 - 2.5D parallax: cut the subject out with ElevenLabs `birefnet-v2-bg-removal` (add the image to the flow with creative_add_flow_asset_node, then generate_image with connect_from; 30 credits), then
   `node scripts/parallax.mjs bg.png cut.png <sec> out.mp4 [xFrac] [bgShift] [fgShift] [fgZoom]`. Test: `out/parallax-test.mp4`.
+- Living stills (no AI): `node scripts/fx.mjs in.mp4 out.mp4 <embers|dust|snow> [leak 0.35]` adds two depth layers of particles + a drifting
+  warm light leak (blend in gbrp, not yuv). Apply after kenburns/parallax, before mix-fx. Test: `out/fx-embers-test.mp4`.
