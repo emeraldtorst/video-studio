@@ -60,3 +60,6 @@ Animated videos with ElevenLabs sound.
 - Download with the FULL content_url (signature covers every parameter). `reels/<name>/spec.json` + `words.json`, then
   `node scripts/kenburns.mjs reels/<name>/spec.json`, add a silent track, then mix-fx (voice @0 so captions stay in sync).
 - Xanadu: `reels/xanadu`, images `assets/xanadu/`, voice `audio/reel6-xanadu.mp3` (20.5 s).
+- Images from Google Flow (free, user account): only in a local session with Claude in Chrome. Open https://flow.google.com in the
+  user's Chrome, pick Nano Banana Pro / 9:16, generate each prompt, download the PNGs into `assets/<reel>/`, then the same pipeline.
+  Vertical 9:16 images need no sideways pan: use `"move":"center"` or a gentle push.
