@@ -54,3 +54,9 @@ Animated videos with ElevenLabs sound.
 - The Largest Land Empire (map reel): https://claude.ai/artifact/ESnuzN39cn6m5rK9p6Q7gb · voice `audio/reel4-empire.mp3` (32.6 s), film 34.5 s.
 - Colosseum Through Time: https://claude.ai/artifact/FB3NS1KoAL2LGxvcHsqWQS
   Voice: `audio/colosseum-voice.mp3` (16.3 s). Scenes 6 / 4 / 3 / 7 s, timed to it.
+
+## Painted reels (fastest, best-looking)
+- 5 images with creative_generate_image (gpt-image-2.5-sunburst gives 1280x720 landscape whatever the prompt says, so shots pan sideways).
+- Download with the FULL content_url (signature covers every parameter). `reels/<name>/spec.json` + `words.json`, then
+  `node scripts/kenburns.mjs reels/<name>/spec.json`, add a silent track, then mix-fx (voice @0 so captions stay in sync).
+- Xanadu: `reels/xanadu`, images `assets/xanadu/`, voice `audio/reel6-xanadu.mp3` (20.5 s).
