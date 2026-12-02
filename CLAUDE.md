@@ -29,9 +29,17 @@ Animated videos with ElevenLabs sound.
 - Scene code lives in `reels/<name>/`. Check it with `node scripts/check.mjs kits/felt/shared.js reels/<name>/scene-*.js`,
   wrap with `node scripts/doc.mjs <kind> <file> <out.json>` and write to the film with ArtifactData `file_path`.
 
+## Map kit (animated maps)
+- `kits/map/data.js` (dot-matrix world + empire extents, made by `kits/map/gen.mjs` from world-atlas), `kits/map/kit.js`
+  (camera, era spread, Silk Road route, labels, word-by-word captions from `W.WORDS`), `kits/map/base.css`.
+- A reel: `reels/<name>/scenes.src.js` (one `//@scene id` block per scene), `words.js` (ElevenLabs word timings), `score.js`.
+- Final mix with sound effects: `node scripts/mix-fx.mjs raw.mp4 out/x.mp4 0.5 audio/voice.mp3@0@1 audio/sfx-boom.mp3@0@0.9 ...`.
+  Effects on hand: `audio/sfx-boom.mp3`, `sfx-whoosh.mp3` (at each cut, -0.15 s), `sfx-gallop.mp3`.
+
 ## Films
 - The Silver Tree (reel): https://claude.ai/artifact/2kQhFPf9XqHDrvu4X33Uun · voice `audio/reel1-silver-tree.mp3` (27.4 s), film 30 s.
 - The Yam (reel): https://claude.ai/artifact/QwQKUMJC1TPBXAF9TSyUEy · voice `audio/reel2-yam.mp3` (24.5 s), film 27 s.
 - The Lost Tomb (reel): https://claude.ai/artifact/GAmD6xihiSjQdR6FnoiX9Z · voice `audio/reel3-lost-tomb.mp3` (29.5 s), film 32 s.
+- The Largest Land Empire (map reel): https://claude.ai/artifact/ESnuzN39cn6m5rK9p6Q7gb · voice `audio/reel4-empire.mp3` (32.6 s), film 34.5 s.
 - Colosseum Through Time: https://claude.ai/artifact/FB3NS1KoAL2LGxvcHsqWQS
   Voice: `audio/colosseum-voice.mp3` (16.3 s). Scenes 6 / 4 / 3 / 7 s, timed to it.
