@@ -44,26 +44,6 @@ Object.assign(W, {
   // Camera: put map point (cx, cy) at the stage point (540, 860), at zoom z.
   cam(el, cx, cy, z) { el.style.transform = 'translate(' + W.f(540 - cx * z) + 'px,' + W.f(860 - cy * z) + 'px) scale(' + z.toFixed(4) + ')'; },
   lerpCam(a, b, p) { return [a[0] + (b[0] - a[0]) * p, a[1] + (b[1] - a[1]) * p, a[2] * Math.pow(b[2] / a[2], p)]; },
-  // Captions: chunks of up to three words, broken at punctuation; the spoken word lights up.
-  chunks() {
-    if (W._ch) return W._ch;
-    const out = []; let cur = [];
-    W.WORDS.forEach((w, i) => { cur.push(i); if (/[.,:;!?]$/.test(w[0]) || cur.length === 3) { out.push(cur); cur = []; } });
-    if (cur.length) out.push(cur);
-    return (W._ch = out);
-  },
-  caption(el, T) {
-    const C = W.chunks(), Wd = W.WORDS;
-    let c = -1;
-    for (let i = 0; i < C.length; i++) if (T >= Wd[C[i][0]][1] - 0.05) c = i;
-    const last = C[C.length - 1], done = T > Wd[last[last.length - 1]][2] + 0.6;
-    if (c < 0 || done) { el.style.opacity = 0; return; }
-    const html = C[c].map((i) => '<span' + (T >= Wd[i][1] - 0.03 ? ' class="on"' : '') + '>' + Wd[i][0] + '</span>').join(' ');
-    if (el.innerHTML !== html) el.innerHTML = html;
-    const p = Math.min(1, (T - Wd[C[c][0]][1] + 0.05) / 0.14);
-    el.style.opacity = 1;
-    el.style.transform = 'scale(' + (0.88 + 0.12 * (1 - Math.pow(1 - p, 3))).toFixed(3) + ')';
-  },
   // A scene of the map reel. spec: cam(t) -> [cx, cy, z]; head: markup for the top; labels: [[text, place, from, to]];
   // route(T) -> 0..1; cars: bool; ring: bool; all: show every era (the hook); onRender(t, T, self).
   mapScene(id, spec) {

@@ -1,0 +1,12 @@
+#stage { --ground:#F4E8CE; --main:#2E8B6A; --second:#23366F; --accent:#D2452F; color:var(--second); font-family:var(--sans, system-ui, sans-serif) }
+.ground { position:absolute; inset:0; overflow:hidden; background:var(--ground) }
+.sky { position:absolute; inset:0; background:linear-gradient(color-mix(in srgb, var(--second) 30%, var(--ground)), color-mix(in srgb, var(--second) 10%, var(--ground)) 40%) }
+.eve { position:absolute; inset:0; pointer-events:none; opacity:0; background:linear-gradient(color-mix(in srgb, var(--accent) 45%, var(--second)) 0%, color-mix(in srgb, var(--accent) 30%, transparent) 35%, transparent 60%, color-mix(in srgb, var(--second) 30%, transparent)) }
+.frame { position:absolute; inset:18px; border:6px double var(--second); border-radius:6px; pointer-events:none }
+.words { position:absolute; margin:0; display:flex; flex-direction:column; gap:8px; left:70px; width:auto; max-width:900px; padding:22px 30px; background:color-mix(in srgb, var(--ground) 92%, transparent); border:5px double var(--second); border-radius:10px } .words > * { margin:0 }
+.head { transform-origin:0 0 }
+.hl { font-family:var(--display, var(--sans, system-ui, sans-serif)); font-size:120px; line-height:.95; font-weight:900; text-transform:uppercase; text-wrap:balance }
+.hl.mid { font-size:88px } .red { color:var(--accent) }
+.tag { font-size:38px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--accent) }
+.cap { position:absolute; left:50px; right:50px; top:1250px; text-align:center; font-family:var(--display, var(--sans, system-ui, sans-serif)); font-size:76px; line-height:1.1; font-weight:900; text-transform:uppercase; transform-origin:50% 50%; color:var(--second); -webkit-text-stroke:14px var(--ground); paint-order:stroke fill }
+.cap span { color:var(--second) } .cap span.on { color:var(--accent) }

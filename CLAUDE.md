@@ -36,7 +36,18 @@ Animated videos with ElevenLabs sound.
 - Final mix with sound effects: `node scripts/mix-fx.mjs raw.mp4 out/x.mp4 0.5 audio/voice.mp3@0@1 audio/sfx-boom.mp3@0@0.9 ...`.
   Effects on hand: `audio/sfx-boom.mp3`, `sfx-whoosh.mp3` (at each cut, -0.15 s), `sfx-gallop.mp3`.
 
+## Fast path for a new reel (any kit)
+1. Voice (George, 1 take) + any new SFX in parallel; type the word timings into `reels/<name>/words.js`.
+2. `reels/<name>/`: `reel.json` (kit, palette, fonts, enter, scenes [id, dur, name, desc] cut on phrases), `scenes.src.js`,
+   `score.js`, optional `shared.js`. Kits: `felt`, `map`, `zurag`; captions live in `kits/core/`.
+3. `node scripts/build-reel.mjs reels/<name> <scratch>/store/<name>` (builds + smoke-tests), then render-film, then mix-fx
+   (whoosh at each cut -0.15 s @0.4, ambience @0.3, voice @1, music 0.5). Check a 3-8 frame contact sheet, then send.
+   Publishing to an animation page is optional (only if the user wants to edit it there).
+- Zurag kit: `kits/zurag/` panorama 3240x1920 (old camp, herds and river, new camp), gers that pack/raise (`W.pack`),
+  caravan along `W.carAt(T)`, story timings in the reel's `W.STORY`. Ambience: `audio/sfx-steppe.mp3`.
+
 ## Films
+- Moving Home (zurag reel, not published to a page): `reels/moving-home`, voice `audio/reel5-moving-home.mp3` (26.6 s), film 29 s.
 - The Silver Tree (reel): https://claude.ai/artifact/2kQhFPf9XqHDrvu4X33Uun · voice `audio/reel1-silver-tree.mp3` (27.4 s), film 30 s.
 - The Yam (reel): https://claude.ai/artifact/QwQKUMJC1TPBXAF9TSyUEy · voice `audio/reel2-yam.mp3` (24.5 s), film 27 s.
 - The Lost Tomb (reel): https://claude.ai/artifact/GAmD6xihiSjQdR6FnoiX9Z · voice `audio/reel3-lost-tomb.mp3` (29.5 s), film 32 s.

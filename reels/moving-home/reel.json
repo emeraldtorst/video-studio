@@ -1,0 +1,12 @@
+{"kit":"zurag","title":"Moving Home","look":"Mongol zurag painting: a wide panorama in flat mineral colours with ink outlines, rounded hills with contour lines, swirl clouds and many tiny herders, gers and animals; word-by-word captions. Rich.",
+ "palette":["#F4E8CE","#2E8B6A","#23366F","#D2452F"],"fonts":{"display":"inter-display","sans":"plus-jakarta-sans"},"enter":{"kind":"wipe","dur":0.35},
+ "scenes":[["hook",3.1,"One hour","A white ger in a painted camp packs itself away in a time-lapse: this house packs up in about an hour."],
+  ["seasons",4.05,"With the seasons","A slow pan across the whole painted panorama of camps, herds, river and hills."],
+  ["times",1.85,"Two to four times","Close on the herds: two to four times a year."],
+  ["grass",2.5,"Fresh grass","Green patches of fresh grass grow under grazing sheep and goats."],
+  ["roll",1.83,"Felt rolls up","The white felt wall of a ger rolls away to one side."],
+  ["fold",2.12,"Lattice folds","The roof poles come down and the wooden lattice wall folds flat."],
+  ["ride",3.05,"Camels and yaks","A caravan of a rider, camels and a yak carrying felt rolls and lattice walks along the track."],
+  ["evening",2.75,"A new camp","In evening light, three gers rise one after another at the new camp by the river."],
+  ["stove",2.05,"Stove lit","Smoke curls from the crown of a ger and its door glows."],
+  ["today",5.7,"Still home","Pull back over the whole painted panorama: many Mongolians still live in gers."]]}
