@@ -69,3 +69,5 @@ Animated videos with ElevenLabs sound.
   `node scripts/parallax.mjs bg.png cut.png <sec> out.mp4 [xFrac] [bgShift] [fgShift] [fgZoom]`. Test: `out/parallax-test.mp4`.
 - Living stills (no AI): `node scripts/fx.mjs in.mp4 out.mp4 <embers|dust|snow> [leak 0.35]` adds two depth layers of particles + a drifting
   warm light leak (blend in gbrp, not yuv). Apply after kenburns/parallax, before mix-fx. Test: `out/fx-embers-test.mp4`.
+- Felt upgrade (Lost Tomb v2): fx.mjs snow 0.22 on the felt render + Cinzel drawtext captions + vignette + grain. WASD Engine is a
+  Godot/Blender game-dev harness, not a free asset source for this pipeline.
