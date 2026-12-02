@@ -4,9 +4,11 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
-const S = JSON.parse(readFileSync(process.argv[2], 'utf8')), FPS = 30, X = 0.6, tmp = join(dirname(S.out), '.kb');
+const S = JSON.parse(readFileSync(process.argv[2], 'utf8')), FPS = 30, WD = new Function('return ' + readFileSync(S.words, 'utf8'))(), X = 0.6, tmp = join(dirname(S.out), '.kb');
 mkdirSync(tmp, { recursive: true });
 const FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf';
+const cueT = (q) => { const k = q.toLowerCase().split(/\s+/); for (let i = 0; i < WD.length; i++) if (k.every((x, j) => (WD[i + j]?.[0] || '').toLowerCase().replace(/[^a-z0-9']/g, '').startsWith(x.replace(/[^a-z0-9']/g, '')))) return WD[i][1]; throw new Error('cue not found: ' + q); };
+if (S.shots[0].cue !== undefined) { const st = S.shots.map((s, i) => (i ? cueT(s.cue) - 0.15 : 0)); S.shots.forEach((s, i) => { s.dur = +((i < st.length - 1 ? st[i + 1] : WD[WD.length - 1][2] + (S.tail ?? 1.8)) - st[i]).toFixed(2); }); }
 const args = ['-y', '-v', 'error'], f = [];
 S.shots.forEach((s, i) => {
   const d = s.dur + (i < S.shots.length - 1 ? X : 0), N = Math.round(d * FPS);

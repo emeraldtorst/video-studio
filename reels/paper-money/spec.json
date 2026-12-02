@@ -1,0 +1,13 @@
+{"out":"/tmp/claude-0/-home-user-video-studio/19fe5af4-3927-5e56-93c0-7137fc21a329/scratchpad/raw/reel7-paper.mp4","words":"reels/paper-money/words.json","title":"PAPER GOLD","tail":2,
+ "shots":[{"img":"assets/paper/p1-market.png","cue":"","move":"right","from":0.1,"to":0.5},
+  {"img":"assets/paper/p1-market.png","cue":"In the empire","move":"left","from":0.5,"to":0.9},
+  {"img":"assets/paper/p2-workshop.png","cue":"They carried","move":"right","from":0.1,"to":0.5},
+  {"img":"assets/paper/p2-workshop.png","cue":"Each note","move":"left","from":0.55,"to":0.95},
+  {"img":"assets/paper/p3-treasury.png","cue":"Paper money was","move":"right","from":0.1,"to":0.5},
+  {"img":"assets/paper/p3-treasury.png","cue":"Marco Polo was stunned","move":"left","from":0.5,"to":0.9},
+  {"img":"assets/paper/p4-port.png","cue":"For a while","move":"right","from":0.1,"to":0.5},
+  {"img":"assets/paper/p4-port.png","cue":"Markets overflowed","move":"left","from":0.5,"to":0.9},
+  {"img":"assets/paper/p5-inflation.png","cue":"But paper has","move":"right","from":0.1,"to":0.5},
+  {"img":"assets/paper/p5-inflation.png","cue":"Prices climbed","move":"left","from":0.5,"to":0.9},
+  {"img":"assets/paper/p6-wallet.png","cue":"Europe would not","move":"right","from":0.1,"to":0.5},
+  {"img":"assets/paper/p6-wallet.png","cue":"Today, nearly","move":"left","from":0.5,"to":0.85}]}

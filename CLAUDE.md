@@ -63,3 +63,5 @@ Animated videos with ElevenLabs sound.
 - Images from Google Flow (free, user account): only in a local session with Claude in Chrome. Open https://flow.google.com in the
   user's Chrome, pick Nano Banana Pro / 9:16, generate each prompt, download the PNGs into `assets/<reel>/`, then the same pipeline.
   Vertical 9:16 images need no sideways pan: use `"move":"center"` or a gentle push.
+- DEFAULT STYLE (user, this session on): painted reels. Long reels: `scripts/autocap.mjs voice script.txt words.json` (no typed timings),
+  shots start on a spoken `cue` phrase in spec.json (2 pans per image). Paper Gold: `reels/paper-money` (95 s, ~3.5 min render).
