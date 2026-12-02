@@ -65,3 +65,5 @@ Animated videos with ElevenLabs sound.
   Vertical 9:16 images need no sideways pan: use `"move":"center"` or a gentle push.
 - DEFAULT STYLE (user, this session on): painted reels. Long reels: `scripts/autocap.mjs voice script.txt words.json` (no typed timings),
   shots start on a spoken `cue` phrase in spec.json (2 pans per image). Paper Gold: `reels/paper-money` (95 s, ~3.5 min render).
+- 2.5D parallax: cut the subject out with ElevenLabs `birefnet-v2-bg-removal` (add the image to the flow with creative_add_flow_asset_node, then generate_image with connect_from; 30 credits), then
+  `node scripts/parallax.mjs bg.png cut.png <sec> out.mp4 [xFrac] [bgShift] [fgShift] [fgZoom]`. Test: `out/parallax-test.mp4`.
