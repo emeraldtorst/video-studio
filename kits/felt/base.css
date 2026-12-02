@@ -1,0 +1,12 @@
+#stage { --ground:#14233F; --main:#C8553D; --second:#F4E9D8; --accent:#E8B04B; color:var(--second); font-family:var(--sans, system-ui, sans-serif) }
+#stage { --sky:color-mix(in srgb, var(--ground) 86%, var(--second)); --skylow:color-mix(in srgb, var(--ground) 62%, var(--accent)); --far:color-mix(in srgb, var(--ground) 74%, var(--second)); --mid:color-mix(in srgb, var(--ground) 62%, var(--main)); --near:color-mix(in srgb, var(--main) 72%, var(--ground)); --steppe:color-mix(in srgb, var(--accent) 42%, var(--ground)); --felt:color-mix(in srgb, var(--second) 88%, var(--accent)); --silver:color-mix(in srgb, var(--second) 78%, var(--ground)); --thread:color-mix(in srgb, var(--second) 62%, transparent) }
+.ground { position:absolute; inset:0; background:var(--ground) }
+.art { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
+.sky { position:absolute; inset:0; background:linear-gradient(var(--ground) 8%, var(--sky) 46%, var(--skylow) 80%) }
+.grain { position:absolute; inset:0; pointer-events:none; opacity:.16; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .94 0 0 0 0 .84 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E") }
+.vig { position:absolute; inset:0; pointer-events:none; background:radial-gradient(120% 75% at 50% 48%, transparent 52%, color-mix(in srgb, var(--ground) 72%, transparent)) }
+.words { position:absolute; margin:0; display:flex; flex-direction:column; gap:16px; left:80px; width:860px } .words > * { margin:0 }
+.kick { font-size:34px; line-height:1.2; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:700 }
+.big { font-family:var(--display, var(--sans, system-ui, sans-serif)); font-size:120px; line-height:1.02; font-weight:400; text-wrap:balance }
+.sub { font-size:44px; line-height:1.25; color:color-mix(in srgb, var(--second) 88%, var(--accent)) }
+.card { padding:26px 34px; background:color-mix(in srgb, var(--ground) 84%, transparent); border:3px dashed color-mix(in srgb, var(--second) 45%, transparent); border-radius:20px }
