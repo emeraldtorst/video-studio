@@ -16,8 +16,12 @@ Animated videos with ElevenLabs sound.
 2. Generate the voice (one take). Use the word timings ElevenLabs returns to set each scene's length before animating.
 3. Download the audio: `./scripts/fetch-audio.sh <url> <name>.mp3` (saves to `audio/`).
 4. Make the animation, timed to the voice.
-5. Final video: the user exports the MP4 from the animation page (download arrow, Export) and uploads it. Then
-   `./scripts/mix.sh <video.mp4> audio/<voice>.mp3 out/<name>.mp4 [voice-start-s] [music-volume]`.
+5. Final video, made here (never ask the user to export): Artifact `read` the film's `index.html`, `artifact-type/app.js`,
+   `artifact-type/app.css`; ArtifactData `list` its `modules` with `out_dir`; then
+   `node scripts/render-film.mjs <player-dir> <store-dir> <raw.mp4>` (~90 s per 30 s reel) and
+   `./scripts/mix.sh <raw.mp4> audio/<voice>.mp3 out/<name>.mp4 0 0.6`. Send `out/<name>.mp4` with SendUserFile.
+   Google fonts don't load here: the MP4 shows the fallback faces unless font files are in `assets/fonts/`.
+- Transitions: `"enter":{"kind":"iris","dur":0.8}` on every scene after the first in `scenes.json`.
 
 ## Reels kit
 - Vertical 1080x1920, cut-felt look: `kits/felt/base.css` + `kits/felt/shared.js` (hills, stars, ger, horse + rider, scrolling bands).
