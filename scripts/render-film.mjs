@@ -11,7 +11,7 @@ const [player, store, out] = process.argv.slice(2);
 const O = 'https://motion-stills.invalid/';
 const three = Object.fromEntries(['index.html', 'artifact-type/app.js', 'artifact-type/app.css'].map((f) => [f, readFileSync(join(player, f))]));
 const md = join(store, 'modules');
-const modules = readdirSync(md).filter((f) => f !== 'fetched-fonts.json.json').map((f) => { const d = JSON.parse(readFileSync(join(md, f), 'utf8')); return { name: f.replace(/\.json$/, ''), kind: d.kind, text: d.text }; });
+const modules = readdirSync(md).filter((f) => f.endsWith('.json') && !f.startsWith('.') && f !== 'fetched-fonts.json.json').map((f) => { const d = JSON.parse(readFileSync(join(md, f), 'utf8')); return { name: f.replace(/\.json$/, ''), kind: d.kind, text: d.text }; });
 const files = { title: 'film', script: 'window.CUT = kit.scenes();', modules, assets: [] };
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
