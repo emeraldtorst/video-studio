@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./scripts/fetch-audio.sh *)",
+      "Bash(./scripts/mix.sh *)",
+      "Bash(ffprobe *)"
+    ]
+  }
+}
