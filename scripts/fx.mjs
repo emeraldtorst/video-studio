@@ -21,4 +21,5 @@ const f = [
   `[base][fa]blend=all_mode=screen:all_opacity=0.55[a1]`, `[a1][n]blend=all_mode=screen:all_opacity=0.85[a2]`,
   `[a2][lk]blend=all_mode=screen:all_opacity=${leak}[a3]`, `[a3]format=yuv420p[v]`,
 ].join(';');
-run(['-i', inp, '-i', `${tmp}/near.png`, '-i', `${tmp}/far.png`, '-i', `${tmp}/leak.png`, '-filter_complex', f, '-map', '[v]', '-map', '0:a?', '-c:v', 'libx264', '-crf', '18', '-c:a', 'copy', '-shortest', out]);
+const dur = spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', inp], { encoding: 'utf8' }).stdout.trim();
+run(['-i', inp, '-i', `${tmp}/near.png`, '-i', `${tmp}/far.png`, '-i', `${tmp}/leak.png`, '-filter_complex', f, '-map', '[v]', '-map', '0:a?', '-c:v', 'libx264', '-crf', '18', '-c:a', 'copy', '-shortest', '-t', dur, out]);
