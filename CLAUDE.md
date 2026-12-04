@@ -71,3 +71,10 @@ Animated videos with ElevenLabs sound.
   warm light leak (blend in gbrp, not yuv). Apply after kenburns/parallax, before mix-fx. Test: `out/fx-embers-test.mp4`.
 - Felt upgrade (Lost Tomb v2): fx.mjs snow 0.22 on the felt render + Cinzel drawtext captions + vignette + grain. WASD Engine is a
   Godot/Blender game-dev harness, not a free asset source for this pipeline.
+
+## NEXT (user request, not started)
+- New story in the Colosseum Through Time style: one fixed viewpoint, flat drawn SVG world, a landmark changing across centuries,
+  year counter. Changes: all text centred at the BOTTOM-MIDDLE (above the Reels UI, about y 1250-1450 on 1080x1920; captions there
+  too), and a distinctive font: bundle a font file in `assets/fonts/` (npm @fontsource/<family>, e.g. Cinzel Decorative, Marcellus,
+  Uncial Antiqua) as a Motion asset so the render shows it. Reuse the Colosseum film code (shared.js `W.view`, era states) as the template.
+  Suggested story: Karakorum from capital (1220) to ruins to Erdene Zuu monastery (1585) to today. Narration: George, 1 take.
