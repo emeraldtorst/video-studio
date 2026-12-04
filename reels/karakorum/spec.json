@@ -1,0 +1,5 @@
+{"out":"/tmp/claude-0/-home-user-video-studio/19fe5af4-3927-5e56-93c0-7137fc21a329/scratchpad/raw/reel8.mp4","words":"reels/karakorum/words.json","font":"assets/fonts/UncialAntiqua-400.woff","capY":1400,"labelY":1210,"labelSize":140,
+ "shots":[{"img":"assets/karakorum/k1-capital.png","dur":10.35,"move":"right","from":0.4,"to":0.6,"label":"1220"},
+  {"img":"assets/karakorum/k2-ruins.png","dur":6.8,"move":"right","from":0.45,"to":0.6,"label":"1388"},
+  {"img":"assets/karakorum/k3-monastery.png","dur":7.15,"move":"right","from":0.45,"to":0.6,"label":"1585"},
+  {"img":"assets/karakorum/k4-today.png","dur":5.6,"move":"right","from":0.45,"to":0.6,"label":"Today"}]}
